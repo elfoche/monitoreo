@@ -1,7 +1,7 @@
 url: http://produccion.cdeluruguay.gob.ar/GAF/forms/login.jsp
-status: up
-code: 200
-responseTime: 551
-lastUpdated: 2026-12-23T03:10:35.148Z
+status: down
+code: 523
+responseTime: 572
+lastUpdated: 2026-12-23T20:53:16.513Z
 startTime: 2022-02-15T12:28:11.000Z
 generator: Upptime <https://github.com/upptime/upptime>
