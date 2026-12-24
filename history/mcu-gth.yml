@@ -1,7 +1,7 @@
 url: http://produccion.cdeluruguay.gob.ar/GTH/forms/login.jsp
-status: down
-code: 523
-responseTime: 3441
-lastUpdated: 2026-12-23T20:52:54.353Z
+status: up
+code: 200
+responseTime: 792
+lastUpdated: 2026-12-24T03:06:57.189Z
 startTime: 2022-02-15T12:28:05.000Z
 generator: Upptime <https://github.com/upptime/upptime>
