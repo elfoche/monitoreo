@@ -1,7 +1,7 @@
 url: https://cloud.cdeluruguay.gob.ar/login?redirect_url=/apps/dashboard/
-status: down
-code: 523
-responseTime: 3363
-lastUpdated: 2026-12-23T20:57:07.712Z
+status: up
+code: 200
+responseTime: 885
+lastUpdated: 2026-12-24T03:07:12.845Z
 startTime: 2022-02-15T12:20:43.000Z
 generator: Upptime <https://github.com/upptime/upptime>
